@@ -234,7 +234,7 @@ MIT — see / zob. [LICENSE](LICENSE).
 
 **Dawid Ewald** — [dewald.edu.pl](https://dewald.edu.pl) · [GitHub @wielebnyd](https://github.com/wielebnyd)
 
-How to cite / Jak cytować: [CITATION.cff](CITATION.cff).
+How to cite / Jak cytować: 
 
 ## ⭐ Star History
 
