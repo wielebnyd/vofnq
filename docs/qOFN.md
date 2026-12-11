@@ -39,8 +39,11 @@ i znaczenie dla rozwiązania.
 5. **Trójkąt jako model dryfu** (po walidacji z Monte Carlo). Trapez
    z płaskim rdzeniem nie próbkuje okolicy wartości nominalnej; trójkąt
    (`QOFN.drift(θ, δ, G)`) tak.
-6. **Rozpoznana granica.** Arytmetyka po współrzędnych opisuje błąd wspólny
-   (dryf całego urządzenia), nie błędy niezależne między bramkami.
+6. **Rozpoznana granica i jej domknięcie.** Arytmetyka po współrzędnych
+   opisuje błąd wspólny (dryf całego urządzenia). Błędy niezależne między
+   bramkami dodaje `vofnq.independent`: poszerzenie każdego α-przekroju
+   o sumę |∂P/∂θ_g|·δ_g (rozszerzenie Zadeha zlinearyzowanej odpowiedzi),
+   z zachowaniem kierunku części wspólnej.
 
 ---
 
@@ -179,7 +182,7 @@ dla części systematycznej.
 | K punktów na zboczu | kształt wyniku, a nie tylko jego krawędzie; zbieżność do zakresu Monte Carlo przy rosnącym K | trójkąt, K = 16: przekroczenie ≤ 0,0001 |
 | Kierunek | informacja, czy wynik rośnie, czy maleje przy dryfie — niedostępna w chmurze punktów Monte Carlo | zgodność 100% przy δ ≤ 0,1 rad |
 | Komonotoniczne scenariusze | dobry model dryfu kalibracji całego urządzenia (część systematyczna μ błędów D-Wave) | — |
-| Ograniczenie: brak błędów niezależnych | dla błędów losowych per współczynnik qOFN zaniża rozrzut 2–4×; w narzędziu QUBO część losową opisuje rozkład Gaussa | walidacja: pokrycie 63–83% |
+| Arytmetyka po współrzędnych nie obejmuje błędów niezależnych | sama zaniża ich rozrzut 2–4×; `vofnq.independent` dodaje je jako symetryczne poszerzenie α-przekrojów (pierwszy rząd), zachowując kierunek części wspólnej; w narzędziu QUBO część losową opisuje rozkład Gaussa | pokrycie: sam dryf wspólny 65–83%, z `vofnq.independent` 100% dla δ ≤ 0,1 rad |
 
 **Wniosek.** qOFN łączy dokładność zwykłego symulatora z tanią analizą
 wrażliwości na błąd systematyczny. W narzędziu do QUBO qOFN opisuje część

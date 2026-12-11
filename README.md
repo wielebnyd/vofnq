@@ -172,8 +172,8 @@ Porównanie z Monte Carlo (4000 losowań, 4 obwody, 6 kubitów; `experiments/`):
 
 - **Dryf wspólny:** zakres qOFN pokrywa się z Monte Carlo; trójkąt,
   K = 16: przekroczenie ≤ 0,0001 przy 32 przebiegach zamiast 4000.
-- **Błędy niezależne per bramka:** przedział jest 2–4× za wąski, 17–37% próbek
-  leży poza nim. vofnq **nie** jest granicą błędu dla takich błędów.
+- **Błędy niezależne per bramka:** sam dryf wspólny daje przedział 2–4× za
+  wąski; `vofnq.independent` domyka lukę (pokrycie 100% dla δ ≤ 0,1 rad).
 
 ## Narzędzie QUBO (`vofnq.qubo`)
 
@@ -183,9 +183,36 @@ odwrócenia kolejności jako qOFN (część systematyczna błędów) z rozkłade
 (część losowa), porównanie wariantów formuły. `pip install -e .[qubo]`,
 polecenie `vofnq-qubo check`. Opis i przykład farmy wiatrowej: [`docs/qubo.md`](docs/qubo.md).
 
+## Błędy niezależne per bramka (`vofnq.independent`)
+
+Arytmetyka qOFN po współrzędnych modeluje dryf wspólny i ukierunkowany. Błędy
+niezależne każdej bramki dodaje `run_with_independent`:
+
+```python
+from vofnq.independent import run_with_independent
+r = run_with_independent(circuit, G, delta_independent=0.1, sigma_random=0.05)
+r.probabilities   # qOFN: dryf wspólny (położenie, kierunek) + poszerzenie od błędów niezależnych
+r.common          # sam dryf wspólny; r.common.direction() = trend odpowiedzi na dryf
+r.radius, r.sigma # najgorszy przypadek i odchylenie części losowej, dla każdego wyniku
+```
+
+Poziom μ_k poszerza się o `(1 − μ_k)·Σ_g δ_g·|∂P/∂θ_g|` (pochodne w jednym
+wsadowym przebiegu, różnice centralne), punkty F odsuwają się od G, więc
+kierunek części wspólnej zostaje zachowany. Bez dryfu ukierunkowanego wynik
+jest liczbą właściwą (S = +1), a trend odczytuje się z `r.common`.
+
+Walidacja z Monte Carlo (błędy niezależne U(−δ, δ), 4 obwody, 6 kubitów,
+`experiments/independent_validation.py`): pokrycie 100% dla δ ≤ 0,1 rad
+(≥ 97,8% przy δ = 0,3), przedział 1,1–2,6× szerszy od rozrzutu MC
+(ostrożny), przewidywane σ zgodne z MC w granicach 0–13%. Sam dryf wspólny
+dawał w tym teście pokrycie 65–83%. Model jest pierwszego rzędu: przy
+δ = 0,3 rad próbki wychodzą poza przedział najwyżej o 0,019.
+
 ## Ograniczenia
 
-- Model opisuje błąd wspólny (dryf urządzenia), nie błędy niezależne per bramka.
+- Arytmetyka qOFN po współrzędnych opisuje dryf wspólny; błędy niezależne
+  dodaje `vofnq.independent` w przybliżeniu pierwszego rzędu (dokładne dla
+  małych δ).
 - Tylko obwody unitarne i pomiar końcowy; brak prawdziwego QPU; wnioskowanie po
   zakończeniu obwodu.
 - Domyślne progi reguł (`vofnq.rules_default`) są punktem startowym i wymagają
