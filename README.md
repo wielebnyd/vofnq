@@ -2,7 +2,7 @@
 
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
-![Tests](https://img.shields.io/badge/tests-118%20passing-brightgreen)
+![Tests](https://img.shields.io/badge/tests-122%20passing-brightgreen)
 ![Accuracy](https://img.shields.io/badge/Qiskit%20match-1e--12-brightgreen)
 ![GPU](https://img.shields.io/badge/GPU-CUDA%20(RTX%203090%20tested)-76b900)
 ![Status](https://img.shields.io/badge/status-Pilot%20Research-yellow)
@@ -46,6 +46,7 @@ przy błędach sterowania.
 
 | # | Hypothesis / Hipoteza | Status | Evidence / Dowód |
 | --- | --- | --- | --- |
+| H0 | vOFN arithmetic is qOFN arithmetic projected to the end levels; for K > 2 qOFN products keep the curvature that vOFN linearises / Arytmetyka vOFN to rzut arytmetyki qOFN na końce zboczy; dla K > 2 iloczyny qOFN zachowują krzywiznę linearyzowaną przez vOFN | ✅ proved + tested / udowodniona i przetestowana | docs §2.8, `tests/test_vofn_vs_qofn.py` |
 | H1 | A circuit with qOFN parameters is exactly a direct sum of 2K ordinary circuits / Obwód z parametrami qOFN jest dokładnie sumą prostą 2K zwykłych obwodów | ✅ confirmed / potwierdzona | theorem + Qiskit agreement to 1e-12 |
 | H2 | The qOFN profile reproduces the Monte Carlo range under common drift with 2K runs / Profil qOFN odtwarza zakres Monte Carlo przy dryfie wspólnym w 2K przebiegach | ✅ confirmed (triangle) / potwierdzona (trójkąt) | K = 16: excess ≤ 1e-4; trapezoid stalls at 7e-3 |
 | H3 | First-order widening of alpha-cuts covers independent per-gate errors / Poszerzenie α-przekrojów pierwszego rzędu obejmuje błędy niezależne bramek | ✅ δ ≤ 0.1 rad, ⚠️ δ = 0.3 | coverage 100% / ≥ 97.8% |
@@ -135,7 +136,7 @@ ma skrypt i test; ograniczenia są wypisane niżej.
 | Document / Dokument | Content / Zawartość |
 | --- | --- |
 | [User guide (EN)](docs/en/README.md) · [Przewodnik (PL)](docs/pl/README.md) | installation, usage, how the simulator works / instalacja, użycie, działanie |
-| [qOFN theory (EN)](docs/en/qOFN.md) · [Teoria (PL)](docs/pl/qOFN.md) | history OFN → vOFN → qOFN, mathematics, significance / historia, matematyka, znaczenie |
+| [qOFN theory (EN)](docs/en/qOFN.md) · [Teoria (PL)](docs/pl/qOFN.md) | history OFN → vOFN → qOFN, mathematics, formal vOFN vs qOFN comparison (§2.8), significance / historia, matematyka, formalne porównanie vOFN i qOFN (§2.8), znaczenie |
 | [QUBO tool (EN)](docs/en/qubo.md) · [Narzędzie QUBO (PL)](docs/pl/qubo.md) | error model, measures, wind-farm example / model błędów, miary, przykład |
 | [Results (EN)](docs/en/experiment-results.md) · [Wyniki (PL)](docs/pl/experiment-results.md) | all experiments with numbers / wszystkie eksperymenty z liczbami |
 | [CHANGELOG](CHANGELOG.md) · [CONTRIBUTING](CONTRIBUTING.md) · [SECURITY](SECURITY.md) · [CITATION.cff](CITATION.cff) | project files / pliki projektu |

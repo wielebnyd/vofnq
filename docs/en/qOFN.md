@@ -8,8 +8,8 @@ generalisation of the vectorial ordered fuzzy numbers **vOFN** of Zarzycki,
 that paper; everything vofnq computes is qOFN. In code: class `QOFN`
 (`StepVOFN` remains as a compatibility alias).
 
-Three parts: the history from OFN to qOFN, the mathematical basis, and the
-significance for the solution.
+Three parts: the history from OFN to qOFN, the mathematical basis (with a
+formal comparison of vOFN and qOFN in §2.8), and the significance for the solution.
 
 ---
 
@@ -173,6 +173,76 @@ number n of independent errors, while a probabilistic spread grows like √n —
 which is why random errors are better described probabilistically and qOFN is
 kept for the systematic part. The same construction, applied to the
 linearised outcome probability, is used by `vofnq.independent`.
+
+### 2.8 Formal difference between vOFN and qOFN
+
+**Spaces.** A vOFN is a vector `v = (a, b, c, d) ∈ ℝ⁴` whose slopes are
+segments. A qOFN is a vector `q = (F_1, …, F_K, G_K, …, G_1) ∈ 𝔽^{2K}`,
+𝔽 ∈ {ℝ, ℂ}, on the grid `μ_k = (k−1)/(K−1)`. Both use componentwise operations.
+
+**Projection and embedding.** Define two maps:
+
+```latex
+\pi : \mathbb{F}^{2K} \to \mathbb{F}^{4}, \qquad \pi(q) = (F_1,\, F_K,\, G_K,\, G_1),
+```
+
+```latex
+\iota_K : \mathbb{R}^{4} \to \mathbb{R}^{2K}, \qquad
+\iota_K(a,b,c,d) = \big(a + (b-a)\mu_k\big)_{k=1}^{K} \,\Vert\, \big(d + (c-d)\mu_k\big)_{k=K}^{1}.
+```
+
+1. **π is a ring homomorphism** (it selects coordinates): for every operation
+   ∘ ∈ {+, −, ·, /}, `π(A ∘ B) = π(A) ∘ π(B)`. vOFN arithmetic is therefore
+   exactly qOFN arithmetic restricted to the levels μ = 0 and μ = 1.
+2. **ι_K is a right inverse of π and a linear map:** `π ∘ ι_K = id`,
+   `ι_K(A + B) = ι_K(A) + ι_K(B)`, `ι_K(λA) = λ ι_K(A)`. For K = 2, ι_K is the
+   identity — a vOFN is a qOFN with K = 2.
+3. **For K > 2, ι_K does not preserve multiplication.** The product of two
+   linear slopes is quadratic in μ, and vOFN replaces it by the chord between
+   the products of the end points. The difference is explicit:
+
+   ```latex
+   \big(\iota_K(A)\cdot\iota_K(B)\big)_{F_k} - \iota_K(A\cdot B)_{F_k}
+     = -\,\mu_k(1-\mu_k)\,(b_A-a_A)(b_B-a_B),
+   ```
+
+   and likewise for the G slope with `(c − d)` in place of `(b − a)`. It
+   vanishes only at the ends (μ = 0, 1) or when a slope is vertical (a crisp
+   value on that slope). Example: A = B = [0, 1, 1, 2], K = 3, μ = 0.5: qOFN
+   gives 0.25, vOFN 0.5.
+4. **Consequence: qOFN keeps curvature, vOFN linearises it.** The qOFN product
+   is the exact samples of the OFN product (`(f_A f_B)(μ_k)`, §2.2); the vOFN
+   product is their linear interpolation between the ends. The same holds for
+   division, powers and nonlinear functions (cos, sin in gates): vOFN knows
+   them only at the slope ends, qOFN at each of the K levels.
+5. **Shape representation error.** If an OFN slope `f` is C², its qOFN
+   polyline satisfies
+
+   ```latex
+   \max_{\mu\in[0,1]} \big| f(\mu) - (I_K f)(\mu) \big| \;\le\; \frac{\max|f''|}{8\,(K-1)^2},
+   ```
+
+   while for vOFN (K = 2) the bound is `max|f''| / 8` and does not shrink.
+   The convergence of the triangle to Monte Carlo as K grows (E1) is a
+   consequence.
+6. **Direction is consistent.** `S_qOFN(A) = sign(G_1 − F_1) = sign(d − a) =
+   S_vOFN(π(A))`: qOFN inherits the vOFN orientation, because direction
+   depends only on the ends, which π keeps.
+7. **Field of coefficients.** vOFN is over ℝ; qOFN over ℂ, which amplitudes
+   need. Shape quantities (support, core, direction, centroid) are defined only
+   for real qOFN.
+
+| | vOFN | qOFN |
+| --- | --- | --- |
+| Space | ℝ⁴ | 𝔽^{2K}, 𝔽 ∈ {ℝ, ℂ} |
+| Slope | segment | polyline through K points |
+| Relation | `vOFN = π(qOFN)` | `qOFN ⊇ ι_K(vOFN)` |
+| Addition, scalar multiplication | compatible with ι_K | compatible with ι_K |
+| Multiplication, division, nonlinear functions | chord between the ends | exact samples on K levels |
+| Shape error of a C² slope | ≤ max\|f''\|/8 | ≤ max\|f''\|/(8(K−1)²) |
+| Direction | `S_A` | `S(π(A)) = S_A` |
+
+Identities 1–3 and 6 are checked in `tests/test_vofn_vs_qofn.py`.
 
 ---
 

@@ -16,7 +16,7 @@ E4 korzysta z niepublikowanych danych autora i nie jest w repozytorium.
 | --- | --- |
 | Każda współrzędna qOFN = zwykły obwód (wyrocznia: Qiskit `Statevector`) | zgodność do 10⁻¹² dla wszystkich bramek |
 | Ten sam obwód na CPU i GPU (RTX 3090) | zgodność do 10⁻¹⁶ (complex128), 10⁻⁵ (complex64) |
-| Testy jednostkowe | 118 zaliczonych (CPU, GPU, moduł QUBO) |
+| Testy jednostkowe | 122 zaliczone na CPU, 125 z testami GPU (w tym moduł QUBO i relacje vOFN–qOFN) |
 
 ## E1. Dryf wspólny: qOFN a Monte Carlo
 

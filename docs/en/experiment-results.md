@@ -16,7 +16,7 @@ E4 uses the author's unpublished data and is not in the repository.
 | --- | --- |
 | Every qOFN coordinate = an ordinary circuit (oracle: Qiskit `Statevector`) | agreement to 1e-12 for all gates |
 | Same circuit on CPU and GPU (RTX 3090) | agreement to 1e-16 (complex128), 1e-5 (complex64) |
-| Unit tests | 118 passing (CPU, GPU, QUBO module) |
+| Unit tests | 122 passing on CPU, 125 with GPU tests (incl. QUBO module and vOFN–qOFN relations) |
 
 ## E1. Common drift: qOFN vs Monte Carlo
 

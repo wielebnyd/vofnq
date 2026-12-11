@@ -9,7 +9,7 @@ z artykułu; wszystko, co liczy vofnq, to qOFN. W kodzie: klasa `QOFN`
 (`StepVOFN` pozostaje jako alias zgodności).
 
 Dokument ma trzy części: historia zmian od OFN do qOFN, podstawy matematyczne
-i znaczenie dla rozwiązania.
+(z formalnym porównaniem vOFN i qOFN w §2.8) i znaczenie dla rozwiązania.
 
 ---
 
@@ -171,6 +171,75 @@ bez wykładniczej liczby kombinacji. Szerokość rośnie liniowo z liczbą
 niezależnych błędów n, podczas gdy rozrzut probabilistyczny rośnie jak √n —
 dlatego dla błędów losowych lepszy jest opis probabilistyczny, a qOFN zostaje
 dla części systematycznej.
+
+### 2.8 Formalna różnica między vOFN a qOFN
+
+**Przestrzenie.** vOFN to wektor `v = (a, b, c, d) ∈ ℝ⁴`, którego zbocza są
+odcinkami. qOFN to wektor `q = (F_1, …, F_K, G_K, …, G_1) ∈ 𝔽^{2K}`,
+𝔽 ∈ {ℝ, ℂ}, na siatce `μ_k = (k−1)/(K−1)`. Działania w obu są po współrzędnych.
+
+**Rzut i zanurzenie.** Definiujemy dwa odwzorowania:
+
+```latex
+\pi : \mathbb{F}^{2K} \to \mathbb{F}^{4}, \qquad \pi(q) = (F_1,\, F_K,\, G_K,\, G_1),
+```
+
+```latex
+\iota_K : \mathbb{R}^{4} \to \mathbb{R}^{2K}, \qquad
+\iota_K(a,b,c,d) = \big(a + (b-a)\mu_k\big)_{k=1}^{K} \,\Vert\, \big(d + (c-d)\mu_k\big)_{k=K}^{1}.
+```
+
+1. **π jest homomorfizmem pierścieni** (wybiera współrzędne): dla każdego
+   działania ∘ ∈ {+, −, ·, /} zachodzi `π(A ∘ B) = π(A) ∘ π(B)`. Arytmetyka
+   vOFN jest więc dokładnie arytmetyką qOFN obciętą do poziomów μ = 0 i μ = 1.
+2. **ι_K jest prawą odwrotnością π i odwzorowaniem liniowym:**
+   `π ∘ ι_K = id`, `ι_K(A + B) = ι_K(A) + ι_K(B)`, `ι_K(λA) = λ ι_K(A)`.
+   Dla K = 2 ι_K jest identycznością — vOFN to qOFN z K = 2.
+3. **Dla K > 2 ι_K nie zachowuje mnożenia.** Iloczyn dwóch zboczy liniowych jest
+   kwadratowy w μ, a vOFN zastępuje go cięciwą między iloczynami końców.
+   Różnica jest jawna:
+
+   ```latex
+   \big(\iota_K(A)\cdot\iota_K(B)\big)_{F_k} - \iota_K(A\cdot B)_{F_k}
+     = -\,\mu_k(1-\mu_k)\,(b_A-a_A)(b_B-a_B),
+   ```
+
+   i analogicznie dla zbocza G z `(c − d)` w miejsce `(b − a)`. Znika tylko na
+   końcach (μ = 0, 1) albo gdy któreś zbocze jest pionowe (liczba ostra na
+   tym zboczu). Przykład: A = B = [0, 1, 1, 2], K = 3, μ = 0,5: qOFN daje
+   0,25, vOFN 0,5.
+4. **Wniosek: qOFN zachowuje krzywiznę, vOFN ją linearyzuje.** Iloczyn qOFN
+   to dokładne próbki iloczynu OFN (`(f_A f_B)(μ_k)`, §2.2), iloczyn vOFN to
+   ich interpolacja liniowa między końcami. To samo dotyczy dzielenia, potęg
+   i funkcji nieliniowych (cos, sin w bramkach): vOFN zna je tylko na końcach
+   zboczy, qOFN na każdym z K poziomów.
+5. **Błąd reprezentacji kształtu.** Jeśli zbocze OFN `f` jest klasy C², to
+   jego łamana qOFN spełnia
+
+   ```latex
+   \max_{\mu\in[0,1]} \big| f(\mu) - (I_K f)(\mu) \big| \;\le\; \frac{\max|f''|}{8\,(K-1)^2},
+   ```
+
+   a dla vOFN (K = 2) ograniczenie wynosi `max|f''| / 8` — nie maleje.
+   Zbieżność trójkąta do Monte Carlo przy rosnącym K (E1) jest tego skutkiem.
+6. **Kierunek jest zgodny.** `S_qOFN(A) = sign(G_1 − F_1) = sign(d − a) =
+   S_vOFN(π(A))`: qOFN dziedziczy orientację vOFN, bo kierunek zależy tylko od
+   końców, które zachowuje π.
+7. **Ciało współczynników.** vOFN jest nad ℝ; qOFN nad ℂ, co jest potrzebne
+   dla amplitud. Wielkości kształtu (nośnik, rdzeń, kierunek, centroid) mają
+   sens tylko dla qOFN rzeczywistych.
+
+| | vOFN | qOFN |
+| --- | --- | --- |
+| Przestrzeń | ℝ⁴ | 𝔽^{2K}, 𝔽 ∈ {ℝ, ℂ} |
+| Zbocze | odcinek | łamana przez K punktów |
+| Związek | `vOFN = π(qOFN)` | `qOFN ⊇ ι_K(vOFN)` |
+| Dodawanie, mnożenie przez skalar | zgodne z ι_K | zgodne z ι_K |
+| Mnożenie, dzielenie, funkcje nieliniowe | cięciwa między końcami | dokładne próbki na K poziomach |
+| Błąd kształtu zbocza C² | ≤ max\|f''\|/8 | ≤ max\|f''\|/(8(K−1)²) |
+| Kierunek | `S_A` | `S(π(A)) = S_A` |
+
+Tożsamości 1–3 i 6 są sprawdzane w `tests/test_vofn_vs_qofn.py`.
 
 ---
 
