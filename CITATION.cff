@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "vofnq: quantum state-vector simulator with qOFN parameters and a QUBO resolvability checker"
+authors:
+  - family-names: Ewald
+    given-names: Dawid
+version: 0.1.0
+date-released: 2026-12-11
+license: MIT
+references:
+  - type: article
+    title: "A Novel Approach to the Vectorial Redefinition of Ordered Fuzzy Numbers for Improved Arithmetic and Directional Representation"
+    authors:
+      - family-names: Zarzycki
+        given-names: H.
+      - family-names: Żak
+        given-names: A.
+      - family-names: Czerniak
+        given-names: J. M.
+    journal: "Applied Sciences"
+    volume: 15
+    issue: 13
+    start: 7427
+    year: 2025

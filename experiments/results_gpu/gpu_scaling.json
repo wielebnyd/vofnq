@@ -1,0 +1,1112 @@
+[
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "crisp",
+  "K": null,
+  "n": 16,
+  "gates": 31,
+  "seconds": 0.09210309997433797,
+  "peak_gib": 0.010864734649658203
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "crisp",
+  "K": null,
+  "n": 17,
+  "gates": 33,
+  "seconds": 0.009997999994084239,
+  "peak_gib": 0.013794422149658203
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "crisp",
+  "K": null,
+  "n": 18,
+  "gates": 35,
+  "seconds": 0.019763699994655326,
+  "peak_gib": 0.019653797149658203
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "crisp",
+  "K": null,
+  "n": 19,
+  "gates": 37,
+  "seconds": 0.03679700000793673,
+  "peak_gib": 0.0313725471496582
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "crisp",
+  "K": null,
+  "n": 20,
+  "gates": 39,
+  "seconds": 0.07409500001813285,
+  "peak_gib": 0.0548100471496582
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "crisp",
+  "K": null,
+  "n": 21,
+  "gates": 41,
+  "seconds": 0.15324459999101236,
+  "peak_gib": 0.1016850471496582
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "crisp",
+  "K": null,
+  "n": 22,
+  "gates": 43,
+  "seconds": 0.31357820000266656,
+  "peak_gib": 0.1954350471496582
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "crisp",
+  "K": null,
+  "n": 23,
+  "gates": 45,
+  "seconds": 0.6424491000070702,
+  "peak_gib": 0.3829350471496582
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "crisp",
+  "K": null,
+  "n": 24,
+  "gates": 47,
+  "seconds": 1.2743854000000283,
+  "peak_gib": 0.7579350471496582
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "crisp",
+  "K": null,
+  "n": 25,
+  "gates": 49,
+  "seconds": 2.6414369999838527,
+  "peak_gib": 1.5079350471496582
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "crisp",
+  "K": null,
+  "n": 26,
+  "gates": 51,
+  "seconds": 5.551863999979105,
+  "peak_gib": 3.007935047149658
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "crisp",
+  "K": null,
+  "n": 27,
+  "gates": 53,
+  "seconds": 11.645602100004908,
+  "peak_gib": 6.007935047149658
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "crisp",
+  "K": null,
+  "n": 28,
+  "gates": 55,
+  "seconds": 23.893112999998266,
+  "peak_gib": 12.007935047149658
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn",
+  "K": 2,
+  "n": 16,
+  "gates": 31,
+  "seconds": 0.01793910001288168,
+  "peak_gib": 0.023574352264404297
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn",
+  "K": 2,
+  "n": 17,
+  "gates": 33,
+  "seconds": 0.030976700014434755,
+  "peak_gib": 0.0392003059387207
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn",
+  "K": 2,
+  "n": 18,
+  "gates": 35,
+  "seconds": 0.06136680001509376,
+  "peak_gib": 0.07045125961303711
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn",
+  "K": 2,
+  "n": 19,
+  "gates": 37,
+  "seconds": 0.12662889997591265,
+  "peak_gib": 0.13295221328735352
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn",
+  "K": 2,
+  "n": 20,
+  "gates": 39,
+  "seconds": 0.26115949999075383,
+  "peak_gib": 0.2579531669616699
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn",
+  "K": 2,
+  "n": 21,
+  "gates": 41,
+  "seconds": 0.5520066000171937,
+  "peak_gib": 0.5079541206359863
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn",
+  "K": 2,
+  "n": 22,
+  "gates": 43,
+  "seconds": 1.1562332999892533,
+  "peak_gib": 1.0079550743103027
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn",
+  "K": 2,
+  "n": 23,
+  "gates": 45,
+  "seconds": 2.411607800022466,
+  "peak_gib": 2.007956027984619
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn",
+  "K": 2,
+  "n": 24,
+  "gates": 47,
+  "seconds": 5.0439664000005,
+  "peak_gib": 4.0079569816589355
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn",
+  "K": 2,
+  "n": 25,
+  "gates": 49,
+  "seconds": 10.534794399980456,
+  "peak_gib": 8.007957935333252
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn",
+  "K": 2,
+  "n": 26,
+  "gates": 51,
+  "seconds": 21.94554239997524,
+  "peak_gib": 16.00795888900757
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn",
+  "K": 4,
+  "n": 16,
+  "gates": 31,
+  "seconds": 0.030181999987689778,
+  "peak_gib": 0.0391993522644043
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn",
+  "K": 4,
+  "n": 17,
+  "gates": 33,
+  "seconds": 0.05857690001721494,
+  "peak_gib": 0.0704503059387207
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn",
+  "K": 4,
+  "n": 18,
+  "gates": 35,
+  "seconds": 0.11976750000030734,
+  "peak_gib": 0.1329512596130371
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn",
+  "K": 4,
+  "n": 19,
+  "gates": 37,
+  "seconds": 0.25178040002356283,
+  "peak_gib": 0.2579522132873535
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn",
+  "K": 4,
+  "n": 20,
+  "gates": 39,
+  "seconds": 0.5231457000190858,
+  "peak_gib": 0.5079531669616699
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn",
+  "K": 4,
+  "n": 21,
+  "gates": 41,
+  "seconds": 1.0966644000145607,
+  "peak_gib": 1.0079541206359863
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn",
+  "K": 4,
+  "n": 22,
+  "gates": 43,
+  "seconds": 2.313857500004815,
+  "peak_gib": 2.0079550743103027
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn",
+  "K": 4,
+  "n": 23,
+  "gates": 45,
+  "seconds": 4.829859199991915,
+  "peak_gib": 4.007956027984619
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn",
+  "K": 4,
+  "n": 24,
+  "gates": 47,
+  "seconds": 10.100164700008463,
+  "peak_gib": 8.007956981658936
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn",
+  "K": 4,
+  "n": 25,
+  "gates": 49,
+  "seconds": 21.076807500008726,
+  "peak_gib": 16.007957935333252
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn",
+  "K": 8,
+  "n": 16,
+  "gates": 31,
+  "seconds": 0.05470530001912266,
+  "peak_gib": 0.07045698165893555
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn",
+  "K": 8,
+  "n": 17,
+  "gates": 33,
+  "seconds": 0.11265500000445172,
+  "peak_gib": 0.13295841217041016
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn",
+  "K": 8,
+  "n": 18,
+  "gates": 35,
+  "seconds": 0.24010009999619797,
+  "peak_gib": 0.25795984268188477
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn",
+  "K": 8,
+  "n": 19,
+  "gates": 37,
+  "seconds": 0.49885689999791794,
+  "peak_gib": 0.5079612731933594
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn",
+  "K": 8,
+  "n": 20,
+  "gates": 39,
+  "seconds": 1.0414451999822631,
+  "peak_gib": 1.007962703704834
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn",
+  "K": 8,
+  "n": 21,
+  "gates": 41,
+  "seconds": 2.204823199979728,
+  "peak_gib": 2.0079641342163086
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn",
+  "K": 8,
+  "n": 22,
+  "gates": 43,
+  "seconds": 4.6158604999945965,
+  "peak_gib": 4.007965564727783
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn",
+  "K": 8,
+  "n": 23,
+  "gates": 45,
+  "seconds": 9.676331700000446,
+  "peak_gib": 8.007966995239258
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn",
+  "K": 8,
+  "n": 24,
+  "gates": 47,
+  "seconds": 20.21830099998624,
+  "peak_gib": 16.007968425750732
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn-chunk1",
+  "K": 4,
+  "n": 16,
+  "gates": 31,
+  "seconds": 0.03365319999284111,
+  "peak_gib": 0.0313868522644043
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn-chunk1",
+  "K": 4,
+  "n": 17,
+  "gates": 33,
+  "seconds": 0.06164830000489019,
+  "peak_gib": 0.0548253059387207
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn-chunk1",
+  "K": 4,
+  "n": 18,
+  "gates": 35,
+  "seconds": 0.12012460001278669,
+  "peak_gib": 0.10170125961303711
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn-chunk1",
+  "K": 4,
+  "n": 19,
+  "gates": 37,
+  "seconds": 0.24721970001701266,
+  "peak_gib": 0.19545221328735352
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn-chunk1",
+  "K": 4,
+  "n": 20,
+  "gates": 39,
+  "seconds": 0.5224508999963291,
+  "peak_gib": 0.3829531669616699
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn-chunk1",
+  "K": 4,
+  "n": 21,
+  "gates": 41,
+  "seconds": 1.0949973000097089,
+  "peak_gib": 0.7579541206359863
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn-chunk1",
+  "K": 4,
+  "n": 22,
+  "gates": 43,
+  "seconds": 2.2904374999925494,
+  "peak_gib": 1.5079550743103027
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn-chunk1",
+  "K": 4,
+  "n": 23,
+  "gates": 45,
+  "seconds": 4.798997799982317,
+  "peak_gib": 3.007956027984619
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn-chunk1",
+  "K": 4,
+  "n": 24,
+  "gates": 47,
+  "seconds": 10.027055799990194,
+  "peak_gib": 6.0079569816589355
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex128",
+  "mode": "vofn-chunk1",
+  "K": 4,
+  "n": 25,
+  "gates": 49,
+  "seconds": 20.995351200021105,
+  "peak_gib": 12.007957935333252
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "crisp",
+  "K": null,
+  "n": 16,
+  "gates": 31,
+  "seconds": 0.00957860000198707,
+  "peak_gib": 0.009399890899658203
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "crisp",
+  "K": null,
+  "n": 17,
+  "gates": 33,
+  "seconds": 0.005644199991365895,
+  "peak_gib": 0.010864734649658203
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "crisp",
+  "K": null,
+  "n": 18,
+  "gates": 35,
+  "seconds": 0.006116700009442866,
+  "peak_gib": 0.013794422149658203
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "crisp",
+  "K": null,
+  "n": 19,
+  "gates": 37,
+  "seconds": 0.006967799999983981,
+  "peak_gib": 0.019653797149658203
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "crisp",
+  "K": null,
+  "n": 20,
+  "gates": 39,
+  "seconds": 0.007394100015517324,
+  "peak_gib": 0.0313725471496582
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "crisp",
+  "K": null,
+  "n": 21,
+  "gates": 41,
+  "seconds": 0.011654500005533919,
+  "peak_gib": 0.0548100471496582
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "crisp",
+  "K": null,
+  "n": 22,
+  "gates": 43,
+  "seconds": 0.02108639999642037,
+  "peak_gib": 0.1016850471496582
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "crisp",
+  "K": null,
+  "n": 23,
+  "gates": 45,
+  "seconds": 0.042676899989601225,
+  "peak_gib": 0.1954350471496582
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "crisp",
+  "K": null,
+  "n": 24,
+  "gates": 47,
+  "seconds": 0.08803759998409078,
+  "peak_gib": 0.3829350471496582
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "crisp",
+  "K": null,
+  "n": 25,
+  "gates": 49,
+  "seconds": 0.1770585999765899,
+  "peak_gib": 0.7579350471496582
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "crisp",
+  "K": null,
+  "n": 26,
+  "gates": 51,
+  "seconds": 0.3652072999975644,
+  "peak_gib": 1.5079350471496582
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "crisp",
+  "K": null,
+  "n": 27,
+  "gates": 53,
+  "seconds": 0.7497101000044495,
+  "peak_gib": 3.007935047149658
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "crisp",
+  "K": null,
+  "n": 28,
+  "gates": 55,
+  "seconds": 1.5598356999980751,
+  "peak_gib": 6.007935047149658
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "crisp",
+  "K": null,
+  "n": 29,
+  "gates": 57,
+  "seconds": 3.2345927999995183,
+  "peak_gib": 12.007935047149658
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 2,
+  "n": 16,
+  "gates": 31,
+  "seconds": 0.007990600017365068,
+  "peak_gib": 0.0157623291015625
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 2,
+  "n": 17,
+  "gates": 33,
+  "seconds": 0.006895200000144541,
+  "peak_gib": 0.023575782775878906
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 2,
+  "n": 18,
+  "gates": 35,
+  "seconds": 0.007232000003568828,
+  "peak_gib": 0.03920173645019531
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 2,
+  "n": 19,
+  "gates": 37,
+  "seconds": 0.011690299987094477,
+  "peak_gib": 0.07045269012451172
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 2,
+  "n": 20,
+  "gates": 39,
+  "seconds": 0.020910499995807186,
+  "peak_gib": 0.13295364379882812
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 2,
+  "n": 21,
+  "gates": 41,
+  "seconds": 0.040128299995558336,
+  "peak_gib": 0.25795459747314453
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 2,
+  "n": 22,
+  "gates": 43,
+  "seconds": 0.08475180002278648,
+  "peak_gib": 0.5079555511474609
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 2,
+  "n": 23,
+  "gates": 45,
+  "seconds": 0.16968399999313988,
+  "peak_gib": 1.0079565048217773
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 2,
+  "n": 24,
+  "gates": 47,
+  "seconds": 0.3477182000060566,
+  "peak_gib": 2.0079574584960938
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 2,
+  "n": 25,
+  "gates": 49,
+  "seconds": 0.708439800015185,
+  "peak_gib": 4.00795841217041
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 2,
+  "n": 26,
+  "gates": 51,
+  "seconds": 1.46786720000091,
+  "peak_gib": 8.007959365844727
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 2,
+  "n": 27,
+  "gates": 53,
+  "seconds": 3.0486823999963235,
+  "peak_gib": 16.007960319519043
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 4,
+  "n": 16,
+  "gates": 31,
+  "seconds": 0.00655760001973249,
+  "peak_gib": 0.0235748291015625
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 4,
+  "n": 17,
+  "gates": 33,
+  "seconds": 0.007226899993838742,
+  "peak_gib": 0.039200782775878906
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 4,
+  "n": 18,
+  "gates": 35,
+  "seconds": 0.011155599990161136,
+  "peak_gib": 0.07045173645019531
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 4,
+  "n": 19,
+  "gates": 37,
+  "seconds": 0.019497000001138076,
+  "peak_gib": 0.13295269012451172
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 4,
+  "n": 20,
+  "gates": 39,
+  "seconds": 0.03845920000458136,
+  "peak_gib": 0.2579536437988281
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 4,
+  "n": 21,
+  "gates": 41,
+  "seconds": 0.08159499999601394,
+  "peak_gib": 0.5079545974731445
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 4,
+  "n": 22,
+  "gates": 43,
+  "seconds": 0.16247420001309365,
+  "peak_gib": 1.007955551147461
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 4,
+  "n": 23,
+  "gates": 45,
+  "seconds": 0.33606249999138527,
+  "peak_gib": 2.0079565048217773
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 4,
+  "n": 24,
+  "gates": 47,
+  "seconds": 0.6791212999960408,
+  "peak_gib": 4.007957458496094
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 4,
+  "n": 25,
+  "gates": 49,
+  "seconds": 1.4121703999990132,
+  "peak_gib": 8.00795841217041
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 4,
+  "n": 26,
+  "gates": 51,
+  "seconds": 2.9438126999884844,
+  "peak_gib": 16.007959365844727
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 8,
+  "n": 16,
+  "gates": 31,
+  "seconds": 0.007741500012343749,
+  "peak_gib": 0.03920745849609375
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 8,
+  "n": 17,
+  "gates": 33,
+  "seconds": 0.010233700013486668,
+  "peak_gib": 0.07045888900756836
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 8,
+  "n": 18,
+  "gates": 35,
+  "seconds": 0.019904699991457164,
+  "peak_gib": 0.13296031951904297
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 8,
+  "n": 19,
+  "gates": 37,
+  "seconds": 0.036679299984825775,
+  "peak_gib": 0.2579617500305176
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 8,
+  "n": 20,
+  "gates": 39,
+  "seconds": 0.07755849999375641,
+  "peak_gib": 0.5079631805419922
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 8,
+  "n": 21,
+  "gates": 41,
+  "seconds": 0.15579980000620708,
+  "peak_gib": 1.0079646110534668
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 8,
+  "n": 22,
+  "gates": 43,
+  "seconds": 0.31908169999951497,
+  "peak_gib": 2.0079660415649414
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 8,
+  "n": 23,
+  "gates": 45,
+  "seconds": 0.6528153000108432,
+  "peak_gib": 4.007967472076416
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 8,
+  "n": 24,
+  "gates": 47,
+  "seconds": 1.3636533999815583,
+  "peak_gib": 8.00796890258789
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn",
+  "K": 8,
+  "n": 25,
+  "gates": 49,
+  "seconds": 2.824656300013885,
+  "peak_gib": 16.007970333099365
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn-chunk1",
+  "K": 4,
+  "n": 16,
+  "gates": 31,
+  "seconds": 0.032733999978518113,
+  "peak_gib": 0.019668102264404297
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn-chunk1",
+  "K": 4,
+  "n": 17,
+  "gates": 33,
+  "seconds": 0.03526030000648461,
+  "peak_gib": 0.0313878059387207
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn-chunk1",
+  "K": 4,
+  "n": 18,
+  "gates": 35,
+  "seconds": 0.03899110000929795,
+  "peak_gib": 0.05482625961303711
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn-chunk1",
+  "K": 4,
+  "n": 19,
+  "gates": 37,
+  "seconds": 0.04105480000725947,
+  "peak_gib": 0.10170221328735352
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn-chunk1",
+  "K": 4,
+  "n": 20,
+  "gates": 39,
+  "seconds": 0.04396799998357892,
+  "peak_gib": 0.19545316696166992
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn-chunk1",
+  "K": 4,
+  "n": 21,
+  "gates": 41,
+  "seconds": 0.07562329998472705,
+  "peak_gib": 0.38295412063598633
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn-chunk1",
+  "K": 4,
+  "n": 22,
+  "gates": 43,
+  "seconds": 0.15616789998603053,
+  "peak_gib": 0.7579550743103027
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn-chunk1",
+  "K": 4,
+  "n": 23,
+  "gates": 45,
+  "seconds": 0.310439499997301,
+  "peak_gib": 1.5079560279846191
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn-chunk1",
+  "K": 4,
+  "n": 24,
+  "gates": 47,
+  "seconds": 0.6322510999743827,
+  "peak_gib": 3.0079569816589355
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn-chunk1",
+  "K": 4,
+  "n": 25,
+  "gates": 49,
+  "seconds": 1.3137664000096265,
+  "peak_gib": 6.007957935333252
+ },
+ {
+  "gpu": "NVIDIA GeForce RTX 3090",
+  "dtype": "complex64",
+  "mode": "vofn-chunk1",
+  "K": 4,
+  "n": 26,
+  "gates": 51,
+  "seconds": 2.699908799986588,
+  "peak_gib": 12.007958889007568
+ }
+]

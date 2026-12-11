@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vofnq"
+version = "0.1.0"
+description = "Quantum state-vector simulator with qOFN parameters (a stepped K-level generalisation of the vectorial ordered fuzzy numbers of Zarzycki, Zak and Czerniak)"
+requires-python = ">=3.10"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Dawid Ewald"}]
+keywords = ["quantum computing", "fuzzy numbers", "ordered fuzzy numbers", "OFN", "QUBO", "quantum annealing", "simulation"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Physics",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+dependencies = ["torch>=2.2", "numpy"]
+
+[project.optional-dependencies]
+test = ["pytest", "qiskit>=1.0"]
+qubo = ["dimod>=0.12"]
+
+[project.scripts]
+vofnq-qubo = "vofnq.qubo.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
