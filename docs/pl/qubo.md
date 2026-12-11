@@ -1,5 +1,7 @@
 # vofnq.qubo — czy wyżarzacz „widzi” Twoje QUBO?
 
+[English version](../en/qubo.md) · [Przewodnik](README.md)
+
 Narzędzie ocenia model QUBO **przed** wysłaniem go na wyżarzacz kwantowy
 (D-Wave): czy po przeskalowaniu do zakresu sprzętu różnice energii między
 rozwiązaniami, które chcesz rozróżnić, są większe niż błędy sterowania.
@@ -50,7 +52,7 @@ Energia jest liniowa względem h i J, więc wszystko liczy się dokładnie:
 - `P_flip` — prawdopodobieństwo, że sprzęt odwróci kolejność, jako **qOFN**:
   rdzeń przy nominalnych parametrach systematycznych, nośnik przy najgorszym
   dryfie systematycznym. Liczone po α-przekrojach (rozszerzenie Zadeha
-  funkcji liniowej, `docs/qOFN.md` §2.7), z rozkładem Gaussa dla części losowej.
+  funkcji liniowej, [`qOFN.md`](qOFN.md) §2.7), z rozkładem Gaussa dla części losowej.
   Wspólne wzmocnienie h i J nie może odwrócić kolejności (tylko skaluje
   różnicę), dlatego wzmocnienia są niezależne.
 - `undecidable` — liczba sąsiednich par w rankingu z rdzeniem

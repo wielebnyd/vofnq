@@ -179,7 +179,7 @@ def main():
     ap.add_argument("--ks", type=int, nargs="+", default=[2, 4, 8, 16])
     ap.add_argument("--device", default="cpu")
     ap.add_argument("--out", default="experiments/results")
-    ap.add_argument("--shape", choices=["trap", "tri"], default="trap",
+    ap.add_argument("--shape", choices=["trap", "tri"], default="tri",
                     help="drift vOFN: trapezoid (core +-delta/3) or triangle (core = nominal)")
     a = ap.parse_args()
     out = Path(a.out); out.mkdir(parents=True, exist_ok=True)

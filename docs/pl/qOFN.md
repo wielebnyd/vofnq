@@ -1,5 +1,7 @@
 # qOFN — schodkowe skierowane liczby rozmyte w vofnq
 
+[English version](../en/qOFN.md) · [Przewodnik](README.md)
+
 **qOFN** to nazwa liczb rozmytych używanych w vofnq: K-poziomowe (schodkowe)
 uogólnienie wektorowych skierowanych liczb rozmytych **vOFN** Zarzyckiego, Żaka
 i Czerniaka. Nazwa „vOFN” w tym repozytorium oznacza wyłącznie klasyczny vOFN
