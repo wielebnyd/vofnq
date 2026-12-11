@@ -19,7 +19,7 @@ Dokument ma trzy części: historia zmian od OFN do qOFN, podstawy matematyczne
 | --- | --- | --- | --- | --- |
 | **OFN** | W. Kosiński, P. Prokopowicz, D. Ślęzak, ok. 2002–2003 | para funkcji `(f, g)` na [0, 1]: zbocze rosnące i opadające | uporządkowanie (kierunek), arytmetyka punktowa na funkcjach, przestrzeń liniowa: `A − A = 0`, brak narastania rozmycia | liczby „niewłaściwe”, reprezentacja funkcyjna trudna obliczeniowo |
 | **vOFN** | H. Zarzycki, A. Żak, J. M. Czerniak, *Applied Sciences* 15(13):7427, 2025 | trapez `A[a, b, c, d]` jako dwa wektory `F_A`, `G_A` | reprezentacja skończona (4 liczby), arytmetyka po współrzędnych, rząd `S_A ∈ {−1, 0, 1}`, operator normalizacji kształtu (SNO), metryka porównań | tylko odcinek na zboczu, tylko liczby rzeczywiste |
-| **qOFN (schodkowy)** | Ewald, projekt vofnq, grudzień 2026 | `2K` współrzędnych na wspólnej siatce poziomów `μ_1 … μ_K` | kształt zbocza przez K punktów, współrzędne zespolone, zastosowanie do symulacji kwantowej | błędy niezależne między bramkami (patrz sekcja 3) |
+| **qOFN (schodkowy)** | D. Ewald, projekt vofnq, grudzień 2026 | `2K` współrzędnych na wspólnej siatce poziomów `μ_1 … μ_K` | kształt zbocza przez K punktów, współrzędne zespolone, zastosowanie do symulacji kwantowej | błędy niezależne między bramkami (patrz sekcja 3) |
 
 ### Zmiany wprowadzone w vofnq, krok po kroku
 
@@ -55,13 +55,13 @@ Dokument ma trzy części: historia zmian od OFN do qOFN, podstawy matematyczne
 
 Niech `K ≥ 2` i niech siatka poziomów przynależności będzie wspólna:
 
-```latex
+```math
 \Lambda_K = \{\mu_1, \dots, \mu_K\}, \qquad \mu_k = \frac{k-1}{K-1}.
 ```
 
 qOFN nad ciałem 𝔽 ∈ {ℝ, ℂ} to wektor
 
-```latex
+```math
 a = (F_1, \dots, F_K,\; G_K, \dots, G_1) \in \mathbb{F}^{2K},
 ```
 
@@ -74,13 +74,13 @@ układzie.
 OFN to para funkcji `(f, g)` na [0, 1] z działaniami punktowymi. Odwzorowanie
 próbkowania
 
-```latex
+```math
 E_K(f, g) = \big(f(\mu_1), \dots, f(\mu_K),\; g(\mu_K), \dots, g(\mu_1)\big)
 ```
 
 zachowuje działania, bo działania OFN są punktowe:
 
-```latex
+```math
 E_K(A \circ B) = E_K(A) \circ E_K(B), \qquad \circ \in \{+, -, \cdot, /\}.
 ```
 
@@ -105,13 +105,13 @@ musi leżeć na tym samym poziomie), dlatego siatka jest globalna.
 
 Stan n kubitów z amplitudami w ℂ^{2K} to element
 
-```latex
+```math
 \Psi \in \mathbb{C}^{2K} \otimes \mathcal{H}_n, \qquad \Psi = \sum_{j=1}^{2K} |j\rangle \otimes |\psi_j\rangle .
 ```
 
 Bramka z rozmytym kątem `θ̃ = (θ_1, …, θ_{2K})` działa blokowo-diagonalnie:
 
-```latex
+```math
 \tilde U(\tilde\theta) = \sum_{j=1}^{2K} |j\rangle\langle j| \otimes U(\theta_j).
 ```
 
@@ -120,7 +120,7 @@ Bramka z rozmytym kątem `θ̃ = (θ_1, …, θ_{2K})` działa blokowo-diagonaln
 ma kąt `θ_j`. Wynika to z tego, że wszystkie `Ũ` są blokowo-diagonalne
 w tej samej bazie `|j⟩`. Prawdopodobieństwo wyniku x to qOFN
 
-```latex
+```math
 P(x) = \big(|\langle x|\psi_1\rangle|^2, \dots, |\langle x|\psi_{2K}\rangle|^2\big).
 ```
 
@@ -133,7 +133,7 @@ Dla kąta `θ̃ = drift(θ, δ)` para `(F_k, G_k)` to końce α-przekroju na poz
 `α = μ_k`. Jeśli prawdopodobieństwo wyniku jest **monotoniczną** funkcją kąta
 na tym przekroju, to obraz przekroju jest wyznaczony przez obraz końców:
 
-```latex
+```math
 p\big([\theta_{F_k}, \theta_{G_k}]\big) = \big[\min(p(\theta_{F_k}), p(\theta_{G_k})),\; \max(\cdot)\big],
 ```
 
@@ -163,7 +163,7 @@ współczynników. Dla niezależnych błędów współczynników opisanych liczb
 rozmytymi rozszerzenie Zadeha funkcji liniowej liczy się dokładnie po
 α-przekrojach:
 
-```latex
+```math
 E_\alpha = \Big[\sum_i \underline{c}_{i,\alpha}\, s_i,\; \sum_i \overline{c}_{i,\alpha}\, s_i\Big] \quad (\text{z uwzględnieniem znaków } s_i),
 ```
 
@@ -180,11 +180,11 @@ odcinkami. qOFN to wektor `q = (F_1, …, F_K, G_K, …, G_1) ∈ 𝔽^{2K}`,
 
 **Rzut i zanurzenie.** Definiujemy dwa odwzorowania:
 
-```latex
+```math
 \pi : \mathbb{F}^{2K} \to \mathbb{F}^{4}, \qquad \pi(q) = (F_1,\, F_K,\, G_K,\, G_1),
 ```
 
-```latex
+```math
 \iota_K : \mathbb{R}^{4} \to \mathbb{R}^{2K}, \qquad
 \iota_K(a,b,c,d) = \big(a + (b-a)\mu_k\big)_{k=1}^{K} \,\Vert\, \big(d + (c-d)\mu_k\big)_{k=K}^{1}.
 ```
@@ -199,7 +199,7 @@ odcinkami. qOFN to wektor `q = (F_1, …, F_K, G_K, …, G_1) ∈ 𝔽^{2K}`,
    kwadratowy w μ, a vOFN zastępuje go cięciwą między iloczynami końców.
    Różnica jest jawna:
 
-   ```latex
+   ```math
    \big(\iota_K(A)\cdot\iota_K(B)\big)_{F_k} - \iota_K(A\cdot B)_{F_k}
      = -\,\mu_k(1-\mu_k)\,(b_A-a_A)(b_B-a_B),
    ```
@@ -216,7 +216,7 @@ odcinkami. qOFN to wektor `q = (F_1, …, F_K, G_K, …, G_1) ∈ 𝔽^{2K}`,
 5. **Błąd reprezentacji kształtu.** Jeśli zbocze OFN `f` jest klasy C², to
    jego łamana qOFN spełnia
 
-   ```latex
+   ```math
    \max_{\mu\in[0,1]} \big| f(\mu) - (I_K f)(\mu) \big| \;\le\; \frac{\max|f''|}{8\,(K-1)^2},
    ```
 

@@ -19,7 +19,7 @@ formal comparison of vOFN and qOFN in §2.8), and the significance for the solut
 | --- | --- | --- | --- | --- |
 | **OFN** | W. Kosiński, P. Prokopowicz, D. Ślęzak, c. 2002–2003 | a pair of functions `(f, g)` on [0, 1]: rising and falling slope | order (direction), pointwise arithmetic on functions, a linear space: `A − A = 0`, no growth of fuzziness | "improper" numbers, functional representation is hard to compute with |
 | **vOFN** | H. Zarzycki, A. Żak, J. M. Czerniak, *Applied Sciences* 15(13):7427, 2025 | trapezoid `A[a, b, c, d]` as two vectors `F_A`, `G_A` | finite representation (4 numbers), componentwise arithmetic, order `S_A ∈ {−1, 0, 1}`, shape normalisation operator (SNO), comparison metric | a slope is a single segment; real numbers only |
-| **qOFN (stepped)** | Ewald, vofnq project, December 2026 | `2K` coordinates on a shared grid of levels `μ_1 … μ_K` | slope shape through K points, complex coordinates, application to quantum simulation | independent errors between gates are not expressible by the arithmetic (handled by `vofnq.independent`, see §3) |
+| **qOFN (stepped)** | D. Ewald, vofnq project, December 2026 | `2K` coordinates on a shared grid of levels `μ_1 … μ_K` | slope shape through K points, complex coordinates, application to quantum simulation | independent errors between gates are not expressible by the arithmetic (handled by `vofnq.independent`, see §3) |
 
 ### Changes introduced in vofnq, step by step
 
@@ -54,13 +54,13 @@ formal comparison of vOFN and qOFN in §2.8), and the significance for the solut
 
 Let `K ≥ 2` and let the grid of membership levels be shared:
 
-```latex
+```math
 \Lambda_K = \{\mu_1, \dots, \mu_K\}, \qquad \mu_k = \frac{k-1}{K-1}.
 ```
 
 A qOFN over a field 𝔽 ∈ {ℝ, ℂ} is a vector
 
-```latex
+```math
 a = (F_1, \dots, F_K,\; G_K, \dots, G_1) \in \mathbb{F}^{2K},
 ```
 
@@ -73,13 +73,13 @@ this layout.
 An OFN is a pair of functions `(f, g)` on [0, 1] with pointwise operations.
 The sampling map
 
-```latex
+```math
 E_K(f, g) = \big(f(\mu_1), \dots, f(\mu_K),\; g(\mu_K), \dots, g(\mu_1)\big)
 ```
 
 preserves the operations, because OFN operations are pointwise:
 
-```latex
+```math
 E_K(A \circ B) = E_K(A) \circ E_K(B), \qquad \circ \in \{+, -, \cdot, /\}.
 ```
 
@@ -105,13 +105,13 @@ on the same level), which is why the grid is global.
 
 The state of n qubits with amplitudes in ℂ^{2K} is an element
 
-```latex
+```math
 \Psi \in \mathbb{C}^{2K} \otimes \mathcal{H}_n, \qquad \Psi = \sum_{j=1}^{2K} |j\rangle \otimes |\psi_j\rangle .
 ```
 
 A gate with a fuzzy angle `θ̃ = (θ_1, …, θ_{2K})` acts block-diagonally:
 
-```latex
+```math
 \tilde U(\tilde\theta) = \sum_{j=1}^{2K} |j\rangle\langle j| \otimes U(\theta_j).
 ```
 
@@ -120,7 +120,7 @@ of 2K ordinary circuits: `|ψ_j⟩` is the state of the ordinary circuit in whic
 every gate has angle `θ_j`. This follows because all `Ũ` are block-diagonal in
 the same basis `|j⟩`. The probability of outcome x is the qOFN
 
-```latex
+```math
 P(x) = \big(|\langle x|\psi_1\rangle|^2, \dots, |\langle x|\psi_{2K}\rangle|^2\big).
 ```
 
@@ -134,7 +134,7 @@ alpha-cut at `α = μ_k`. If an outcome probability is a **monotone** function o
 the angle on that cut, the image of the cut is determined by the images of its
 end points:
 
-```latex
+```math
 p\big([\theta_{F_k}, \theta_{G_k}]\big) = \big[\min(p(\theta_{F_k}), p(\theta_{G_k})),\; \max(\cdot)\big],
 ```
 
@@ -164,7 +164,7 @@ The QUBO energy `E(x) = Σ h_i x_i + Σ J_ij x_i x_j` is linear in the
 coefficients. For independent fuzzy errors of the coefficients, the Zadeh
 extension of a linear function is computed exactly on alpha-cuts:
 
-```latex
+```math
 E_\alpha = \Big[\sum_i \underline{c}_{i,\alpha}\, s_i,\; \sum_i \overline{c}_{i,\alpha}\, s_i\Big] \quad (\text{taking the signs of } s_i \text{ into account}),
 ```
 
@@ -182,11 +182,11 @@ segments. A qOFN is a vector `q = (F_1, …, F_K, G_K, …, G_1) ∈ 𝔽^{2K}`,
 
 **Projection and embedding.** Define two maps:
 
-```latex
+```math
 \pi : \mathbb{F}^{2K} \to \mathbb{F}^{4}, \qquad \pi(q) = (F_1,\, F_K,\, G_K,\, G_1),
 ```
 
-```latex
+```math
 \iota_K : \mathbb{R}^{4} \to \mathbb{R}^{2K}, \qquad
 \iota_K(a,b,c,d) = \big(a + (b-a)\mu_k\big)_{k=1}^{K} \,\Vert\, \big(d + (c-d)\mu_k\big)_{k=K}^{1}.
 ```
@@ -201,7 +201,7 @@ segments. A qOFN is a vector `q = (F_1, …, F_K, G_K, …, G_1) ∈ 𝔽^{2K}`,
    linear slopes is quadratic in μ, and vOFN replaces it by the chord between
    the products of the end points. The difference is explicit:
 
-   ```latex
+   ```math
    \big(\iota_K(A)\cdot\iota_K(B)\big)_{F_k} - \iota_K(A\cdot B)_{F_k}
      = -\,\mu_k(1-\mu_k)\,(b_A-a_A)(b_B-a_B),
    ```
@@ -218,7 +218,7 @@ segments. A qOFN is a vector `q = (F_1, …, F_K, G_K, …, G_1) ∈ 𝔽^{2K}`,
 5. **Shape representation error.** If an OFN slope `f` is C², its qOFN
    polyline satisfies
 
-   ```latex
+   ```math
    \max_{\mu\in[0,1]} \big| f(\mu) - (I_K f)(\mu) \big| \;\le\; \frac{\max|f''|}{8\,(K-1)^2},
    ```
 
