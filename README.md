@@ -6,6 +6,9 @@
 ![Accuracy](https://img.shields.io/badge/Qiskit%20match-1e--12-brightgreen)
 ![GPU](https://img.shields.io/badge/GPU-CUDA%20(RTX%203090%20tested)-76b900)
 ![Status](https://img.shields.io/badge/status-Pilot%20Research-yellow)
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25097079-blue)](https://doi.org/10.5281/zenodo.25097079)
+
+
 
 **vofnq** is a quantum state-vector simulator (PyTorch, CPU/CUDA) whose gate
 parameters are **qOFN** — stepped ordered fuzzy numbers, a K-level
