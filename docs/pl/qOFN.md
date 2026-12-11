@@ -19,7 +19,7 @@ Dokument ma trzy części: historia zmian od OFN do qOFN, podstawy matematyczne
 | --- | --- | --- | --- | --- |
 | **OFN** | W. Kosiński, P. Prokopowicz, D. Ślęzak, ok. 2002–2003 | para funkcji `(f, g)` na [0, 1]: zbocze rosnące i opadające | uporządkowanie (kierunek), arytmetyka punktowa na funkcjach, przestrzeń liniowa: `A − A = 0`, brak narastania rozmycia | liczby „niewłaściwe”, reprezentacja funkcyjna trudna obliczeniowo |
 | **vOFN** | H. Zarzycki, A. Żak, J. M. Czerniak, *Applied Sciences* 15(13):7427, 2025 | trapez `A[a, b, c, d]` jako dwa wektory `F_A`, `G_A` | reprezentacja skończona (4 liczby), arytmetyka po współrzędnych, rząd `S_A ∈ {−1, 0, 1}`, operator normalizacji kształtu (SNO), metryka porównań | tylko odcinek na zboczu, tylko liczby rzeczywiste |
-| **qOFN (schodkowy)** | projekt vofnq, grudzień 2026 | `2K` współrzędnych na wspólnej siatce poziomów `μ_1 … μ_K` | kształt zbocza przez K punktów, współrzędne zespolone, zastosowanie do symulacji kwantowej | błędy niezależne między bramkami (patrz sekcja 3) |
+| **qOFN (schodkowy)** | Ewald, projekt vofnq, grudzień 2026 | `2K` współrzędnych na wspólnej siatce poziomów `μ_1 … μ_K` | kształt zbocza przez K punktów, współrzędne zespolone, zastosowanie do symulacji kwantowej | błędy niezależne między bramkami (patrz sekcja 3) |
 
 ### Zmiany wprowadzone w vofnq, krok po kroku
 
