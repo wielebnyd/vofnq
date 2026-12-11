@@ -19,7 +19,7 @@ formal comparison of vOFN and qOFN in §2.8), and the significance for the solut
 | --- | --- | --- | --- | --- |
 | **OFN** | W. Kosiński, P. Prokopowicz, D. Ślęzak, c. 2002–2003 | a pair of functions `(f, g)` on [0, 1]: rising and falling slope | order (direction), pointwise arithmetic on functions, a linear space: `A − A = 0`, no growth of fuzziness | "improper" numbers, functional representation is hard to compute with |
 | **vOFN** | H. Zarzycki, A. Żak, J. M. Czerniak, *Applied Sciences* 15(13):7427, 2025 | trapezoid `A[a, b, c, d]` as two vectors `F_A`, `G_A` | finite representation (4 numbers), componentwise arithmetic, order `S_A ∈ {−1, 0, 1}`, shape normalisation operator (SNO), comparison metric | a slope is a single segment; real numbers only |
-| **qOFN (stepped)** | vofnq project, December 2026 | `2K` coordinates on a shared grid of levels `μ_1 … μ_K` | slope shape through K points, complex coordinates, application to quantum simulation | independent errors between gates are not expressible by the arithmetic (handled by `vofnq.independent`, see §3) |
+| **qOFN (stepped)** | Ewald, vofnq project, December 2026 | `2K` coordinates on a shared grid of levels `μ_1 … μ_K` | slope shape through K points, complex coordinates, application to quantum simulation | independent errors between gates are not expressible by the arithmetic (handled by `vofnq.independent`, see §3) |
 
 ### Changes introduced in vofnq, step by step
 
