@@ -233,9 +233,14 @@ MIT — see / zob. [LICENSE](LICENSE).
 
 ## 👤 Author / Autor
 
-**Dawid Ewald** — [dewald.edu.pl](https://dewald.edu.pl) · [GitHub @wielebnyd](https://github.com/wielebnyd)
+**Dr inż. Dawid Ewald** (PhD Eng.)  
+prof. PBS — Faculty of Telecommunications, Computer Science and Electrical Engineering  
+Department of Intelligent Systems  
+Bydgoszcz University of Science and Technology  
+[wtiie.pbs.edu.pl](https://wtiie.pbs.edu.pl) — [dewald.edu.pl](https://dewald.edu.pl) · [GitHub @wielebnyd](https://github.com/wielebnyd)
 
 How to cite / Jak cytować: 
+Ewald, D. (2026) “vofnq: quantum state-vector simulator with qOFN parameters and a QUBO resolvability checker”. Zenodo. Available at: https://doi.org/10.5281/zenodo.25097079. https://doi.org/10.5281/zenodo.25097079
 
 ## ⭐ Star History
 
